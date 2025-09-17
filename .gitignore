@@ -42,6 +42,3 @@ build/
 *.keystore
 *.db
 *.env
-application-*.properties
-**/application.properties
-secret-*.properties
